@@ -1,0 +1,21 @@
+{
+  "id": "2026-11-30",
+  "topic": "Your catch-up list",
+  "caption": "Lots of owners finish the paid work and then start on the other list: replies, quotes to chase, times to lock in. I'd love to know what's sitting on yours. Which one do you keep putting off?",
+  "hashtags": ["#smallbusinessau", "#tradie", "#sydneybusiness", "#automation", "#smallbusinesstips"],
+  "carousel": {"slides": [
+    {"headline": "What's still on your list tonight?", "accent": "your list"},
+    {"headline": "The paid work is done.", "accent": "done", "body": "Then the other list starts. The one made of messages and follow-ups."},
+    {"headline": "Replies you owe people.", "accent": "Replies", "body": "A question about timing. An enquiry you saw mid-job and meant to answer."},
+    {"headline": "Quotes you meant to chase.", "accent": "Quotes", "body": "And bookings still waiting for a time to be locked in."},
+    {"headline": "What if one came off?", "accent": "came off?", "body": "A helper handles that single job in your voice. Anything unsure comes back to you."},
+    {"headline": "Which one would you pick?", "accent": "you pick?", "body": "Replies, quote follow-ups or bookings. Or tell me one I haven't named."}
+  ]},
+  "reel": {"beats": [
+    {"text": "What's still on your list tonight?", "accent": "your list"},
+    {"text": "The paid work is done. Then the messages start.", "accent": "messages start."},
+    {"text": "Late replies can leave people waiting, or looking elsewhere.", "accent": "looking elsewhere."},
+    {"text": "What if one of those jobs came off your list?", "accent": "off your list?"},
+    {"text": "Like chasing a quote, in your voice.", "bubble": "Hi! Just checking you got the quote. Any questions?", "accent": "in your voice."}
+  ]}
+}
