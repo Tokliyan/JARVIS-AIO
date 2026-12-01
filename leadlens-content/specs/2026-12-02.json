@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-02",
+  "topic": "The half-typed reply",
+  "caption": "You start typing a reply, then a customer walks in or the job needs both hands. Hours later it can still be sitting there unsent, while someone waits to hear from you. Has this happened to you lately?",
+  "hashtags": ["#smallbusinessau", "#sydneybusiness", "#tradie", "#automation", "#smallbusinesstips"],
+  "carousel": {"slides": [
+    {"headline": "That reply you started? Still unsent.", "accent": "Still unsent"},
+    {"headline": "You meant to answer.", "accent": "meant to", "body": "You saw the message, opened it and started typing."},
+    {"headline": "Then work got in the way.", "accent": "work", "body": "A customer walked in. The phone rang. The job needed both hands."},
+    {"headline": "It's easy to think it's sent.", "accent": "think it's sent", "body": "You remember replying. The rest of your day moves on."},
+    {"headline": "They only see silence.", "accent": "silence", "body": "They can't see you were busy. They might ask someone else."},
+    {"headline": "What if the first reply didn't wait?", "accent": "didn't wait", "body": "A helper answers in your voice. Anything unsure comes back to you."}
+  ]},
+  "reel": {"beats": [
+    {"text": "That reply you started? Still unsent.", "accent": "Still unsent."},
+    {"text": "A customer walked in, or the job needed both hands.", "accent": "both hands."},
+    {"text": "They only see silence, and might ask someone else.", "accent": "silence,"},
+    {"text": "What if the first reply didn't wait for you?", "accent": "didn't wait"},
+    {"text": "A quick answer, in your voice.", "bubble": "Hi! Thanks for your message. What can I help you with?", "accent": "in your voice."}
+  ]}
+}
