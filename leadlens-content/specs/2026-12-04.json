@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-04",
+  "topic": "Moving a booking",
+  "caption": "Plans change, and a customer needs a different time while you're in the middle of a job. A helper could take that message, offer times you've said are free and pass anything unusual back to you. How do you handle reschedules now?",
+  "hashtags": ["#smallbusinessau", "#sydneybusiness", "#tradie", "#automation", "#smallbusinesstips"],
+  "carousel": {"slides": [
+    {"headline": "\"Can we move it to another day?\"", "accent": "another day"},
+    {"headline": "Plans change.", "accent": "change", "body": "A customer can't make their time and sends you a message."},
+    {"headline": "You're busy when it lands.", "accent": "busy", "body": "So the new time waits until you can stop and check your calendar."},
+    {"headline": "What if a helper offered new times?", "accent": "new times", "body": "It replies in your voice, using the times you've said are free."},
+    {"headline": "The customer picks one.", "accent": "picks one", "body": "The booking moves, and you can see what changed."},
+    {"headline": "Anything unusual comes back to you.", "accent": "back to you", "body": "A tricky request or an unsure answer is yours to decide."}
+  ]},
+  "reel": {"beats": [
+    {"text": "\"Can we move it to another day?\"", "accent": "another day?"},
+    {"text": "You're mid-job, so the new time has to wait.", "accent": "has to wait."},
+    {"text": "Meanwhile your customer still doesn't know when you're coming.", "accent": "doesn't know"},
+    {"text": "What if a helper offered times you've said are free?", "accent": "you've said are free?"},
+    {"text": "They pick one. Odd requests come to you.", "bubble": "No problem. Would Tuesday morning or Thursday afternoon suit?", "accent": "come to you."}
+  ]}
+}
