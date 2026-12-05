@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-06",
+  "topic": "Replies that stay yours",
+  "caption": "Some messages deserve a real answer from the owner, like a complaint or a tricky job. Before using any helper, I'd decide which ones it should never handle by itself. What would you always keep for yourself?",
+  "hashtags": ["#smallbusinessau", "#sydneybusiness", "#tradie", "#automation", "#smallbusinesstips"],
+  "carousel": {"slides": [
+    {"headline": "Which replies should always stay yours?", "accent": "stay yours"},
+    {"headline": "Not every message is routine.", "accent": "Not every", "body": "Some need your judgement, your experience or a proper conversation."},
+    {"headline": "An unhappy customer.", "accent": "unhappy", "body": "They should hear from you. You know the job and can put it right."},
+    {"headline": "A job that's out of the ordinary.", "accent": "out of the ordinary", "body": "You'll want the details before you say yes, no or maybe."},
+    {"headline": "A favour or a special deal.", "accent": "special deal", "body": "That's your call. A helper shouldn't promise it for you."},
+    {"headline": "What if you drew that line first?", "accent": "that line", "body": "Routine questions get your approved answers. The rest comes to you."}
+  ]},
+  "reel": {"beats": [
+    {"text": "Which replies should always stay yours?", "accent": "stay yours?"},
+    {"text": "A complaint or an odd job needs your judgement.", "accent": "your judgement."},
+    {"text": "A rushed or wrong promise can leave a customer let down.", "accent": "let down."},
+    {"text": "What if you chose what a helper leaves for you?", "accent": "leaves for you?"},
+    {"text": "It holds the chat until you can answer.", "bubble": "Thanks for letting us know. I'll pass this straight to the owner.", "accent": "until you can answer."}
+  ]}
+}
