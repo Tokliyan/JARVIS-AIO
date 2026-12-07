@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-08",
+  "topic": "Messages in too many places",
+  "caption": "A text here, a DM there, an email you haven't opened. When enquiries land in different places, one can easily slip past. A helper could reply first and tell you what's waiting. Where do most of your enquiries land?",
+  "hashtags": ["#smallbusinessau", "#sydneybusiness", "#tradie", "#automation", "#smallbusinesstips"],
+  "carousel": {"slides": [
+    {"headline": "Which inbox did that enquiry land in?", "accent": "Which inbox"},
+    {"headline": "A text on your phone.", "accent": "text", "body": "You see it between jobs and mean to reply later."},
+    {"headline": "A DM on Instagram.", "accent": "DM", "body": "It sits there while you check everything else first."},
+    {"headline": "An email you haven't opened.", "accent": "haven't opened", "body": "It might be a customer. It might be nothing. You won't know yet."},
+    {"headline": "One slips past, and that's a customer.", "accent": "slips past", "body": "They don't know you were busy. They just keep looking."},
+    {"headline": "What if a helper replied first?", "accent": "replied first", "body": "It answers in your voice, then tells you what's waiting."}
+  ]},
+  "reel": {"beats": [
+    {"text": "Which inbox did that enquiry land in?", "accent": "Which inbox"},
+    {"text": "A text, a DM and an email, all waiting on you.", "accent": "all waiting"},
+    {"text": "One slips past, and the customer keeps looking.", "accent": "slips past,"},
+    {"text": "What if a helper replied first, then told you?", "accent": "replied first,"},
+    {"text": "The customer hears back, and you see what's waiting.", "bubble": "Thanks for your message! I've got the details and passed them to the owner.", "accent": "hears back,"}
+  ]}
+}
