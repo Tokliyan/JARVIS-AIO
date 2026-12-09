@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-10",
+  "topic": "Details before you call back",
+  "caption": "A message that just says \"how much?\" usually means a call back to find out what the job even is. A helper could reply first and ask the basics, so you call back already knowing. What do you always need to ask before you can quote?",
+  "hashtags": ["#smallbusinessau", "#sydneybusiness", "#tradie", "#automation", "#smallbusinesstips"],
+  "carousel": {"slides": [
+    {"headline": "\"How much?\" isn't much to go on.", "accent": "How much?"},
+    {"headline": "Enquiries often arrive half-finished.", "accent": "half-finished", "body": "No suburb, no job details, no idea when they need it."},
+    {"headline": "So you call back to ask.", "accent": "call back", "body": "Between jobs, you ask question after question before you can help."},
+    {"headline": "What if a helper asked first?", "accent": "asked first", "body": "It replies in your voice and asks the questions you always ask."},
+    {"headline": "You call back already knowing.", "accent": "already knowing", "body": "What the job is, where it is and when they need it."},
+    {"headline": "Pricing stays your call.", "accent": "your call", "body": "It gathers the details. You decide what to quote."}
+  ]},
+  "reel": {"beats": [
+    {"text": "\"How much?\" isn't much to go on.", "accent": "How much?"},
+    {"text": "No suburb, no job details, no idea when.", "accent": "no idea when."},
+    {"text": "So you call back between jobs just to ask the basics.", "accent": "the basics."},
+    {"text": "What if a helper asked your usual questions first?", "accent": "asked your usual questions"},
+    {"text": "You call back knowing the job. Pricing stays yours.", "bubble": "Thanks for reaching out! What's the job, which suburb, and when do you need it done?", "accent": "knowing the job."}
+  ]}
+}
