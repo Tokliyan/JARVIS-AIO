@@ -9,10 +9,11 @@ hardware.
 This file holds the **current state only**. Each night replaces "Last check"
 instead of adding to it. Past nights are in git history.
 
-## Last check — 10 Dec 2026: OK
+## Last check — 11 Dec 2026: OK
 
-- Roadmap queue: read OK, 0 open items (4 projects seen).
-- Last successful queue read: 10 Dec 2026.
+- Roadmap queue: read OK, 0 open items (4 projects seen; confirmed with an
+  unfiltered read too, so it isn't the `?project=ambient` filter missing).
+- Last successful queue read: 11 Dec 2026.
 - Built: nothing — the roadmap had no open items and nothing was queued in this
   file.
 - Daily Status report: sent.
