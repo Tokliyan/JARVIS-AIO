@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-12",
+  "topic": "Weekend enquiries",
+  "caption": "Weekends are when plenty of people sit down and send enquiries, and Monday is when most of us finally see them. A helper could reply while you're off, and leave you a short list to start the week. What do you do about weekend messages right now?",
+  "hashtags": ["#smallbusinessau", "#sydneybusiness", "#tradie", "#automation", "#smallbusinesstips"],
+  "carousel": {"slides": [
+    {"headline": "Who's answering your weekend messages?", "accent": "weekend messages"},
+    {"headline": "Weekends are when people browse.", "accent": "browse", "body": "They have time, so they send an enquiry and wait for a reply."},
+    {"headline": "You're off, and that's fair.", "accent": "that's fair", "body": "Nobody wants to be on their phone all Saturday."},
+    {"headline": "Monday brings a pile.", "accent": "pile", "body": "By the time you reply, they may have found someone who answered sooner."},
+    {"headline": "What if a helper covered the weekend?", "accent": "covered the weekend", "body": "It replies in your voice and asks the basics while you rest."},
+    {"headline": "Monday starts with a short list.", "accent": "short list", "body": "Who wrote, what they need and what's left for you to decide."}
+  ]},
+  "reel": {"beats": [
+    {"text": "Who's answering your weekend messages?", "accent": "weekend messages"},
+    {"text": "People send enquiries on Saturday and wait for a reply.", "accent": "wait for a reply."},
+    {"text": "You're off, so Monday starts with a pile.", "accent": "a pile."},
+    {"text": "What if a helper covered the weekend for you?", "accent": "covered the weekend"},
+    {"text": "Monday starts with a short list, not a pile.", "bubble": "Thanks for your message! The team is off today, but I can take a few details so they can get back to you.", "accent": "short list,"}
+  ]}
+}
