@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-14",
+  "topic": "Test it before customers see it",
+  "caption": "Before any helper replies to your customers, I'd message it like a customer myself and try to trip it up. Better that you find the awkward answers than they do. What's the trickiest question you'd throw at it?",
+  "hashtags": ["#smallbusinessau", "#sydneybusiness", "#tradie", "#automation", "#smallbusinesstips"],
+  "carousel": {"slides": [
+    {"headline": "Would you let it talk to your customers?", "accent": "your customers"},
+    {"headline": "Test it before anyone else does.", "accent": "Test it", "body": "Message it like a customer would, typos and all."},
+    {"headline": "Ask the messy questions.", "accent": "messy", "body": "Half a sentence, two jobs at once, or a suburb you don't cover."},
+    {"headline": "Try to make it guess.", "accent": "guess", "body": "Ask something it can't know. It should pass that to you."},
+    {"headline": "Read it as your customer would.", "accent": "your customer", "body": "Does it sound like you? Would you be happy to get that reply?"},
+    {"headline": "Not happy? Don't switch it on.", "accent": "Don't switch it on", "body": "Fix what sounds wrong, then test it again."}
+  ]},
+  "reel": {"beats": [
+    {"text": "Would you let it talk to your customers?", "accent": "your customers"},
+    {"text": "One wrong answer, and your name is on it.", "accent": "your name"},
+    {"text": "What if you tested it like a customer first?", "accent": "tested it"},
+    {"text": "Ask it something it can't know, and see what it does.", "accent": "it can't know,"},
+    {"text": "It shouldn't guess. It should pass it to you.", "bubble": "I'm not sure about that one, so I'll pass it to the owner to answer.", "accent": "pass it to you."}
+  ]}
+}
