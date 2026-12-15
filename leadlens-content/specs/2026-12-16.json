@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-16",
+ "topic": "Enquiries over the holidays",
+ "caption": "Even when you're closed for Christmas, people keep sending messages. A helper could reply, ask what they need and have a list ready for your first day back. What's your plan for messages over the break?",
+ "hashtags": [
+  "#smallbusinessau",
+  "#sydneybusiness",
+  "#tradie",
+  "#automation",
+  "#smallbusinesstips"
+ ],
+ "carousel": {
+  "slides": [
+   {
+    "headline": "Closed for Christmas. Your inbox isn't.",
+    "accent": "Your inbox isn't"
+   },
+   {
+    "headline": "People still send enquiries.",
+    "accent": "still send",
+    "body": "They're off work, planning the new year, and asking around."
+   },
+   {
+    "headline": "You're away, and that's the point.",
+    "accent": "that's the point",
+    "body": "A proper break means the phone stays down."
+   },
+   {
+    "headline": "But silence looks like a no.",
+    "accent": "silence",
+    "body": "They won't wait weeks. They'll message someone who replied."
+   },
+   {
+    "headline": "What if a helper kept the lights on?",
+    "accent": "kept the lights on",
+    "body": "It replies in your voice and says when you're back."
+   },
+   {
+    "headline": "Day one back starts with a list.",
+    "accent": "a list",
+    "body": "Who wrote, what they need, and what's left for you."
+   }
+  ]
+ },
+ "reel": {
+  "beats": [
+   {
+    "text": "Closed for Christmas. Your inbox isn't.",
+    "accent": "Your inbox isn't."
+   },
+   {
+    "text": "People are off work and sending enquiries all break.",
+    "accent": "sending enquiries"
+   },
+   {
+    "text": "You're away, so nobody answers. Silence looks like a no.",
+    "accent": "Silence looks like a no."
+   },
+   {
+    "text": "What if a helper replied while you rested?",
+    "accent": "a helper replied"
+   },
+   {
+    "text": "Sent automatically, in your voice.",
+    "bubble": "Thanks for your message! We're back in the new year. What do you need?",
+    "accent": "in your voice."
+   }
+  ]
+ }
+}
