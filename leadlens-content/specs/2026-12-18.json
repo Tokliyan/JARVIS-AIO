@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-18",
+  "topic": "You can see every reply",
+  "caption": "If a helper is replying to your customers, you should be able to see exactly what it said. No black box, no surprises. What would you want to check first before you trusted one?",
+  "hashtags": ["#smallbusinessau", "#sydneybusiness", "#tradie", "#automation", "#smallbusinesstips"],
+  "carousel": {"slides": [
+    {"headline": "Would you trust a helper you can't see?", "accent": "can't see"},
+    {"headline": "It's your name on every reply.", "accent": "your name", "body": "Customers don't know it's a helper. They just know it's you."},
+    {"headline": "So you should see what it said.", "accent": "see what it said", "body": "Every message, in order, the same way the customer saw it."},
+    {"headline": "You decide what it can answer.", "accent": "you decide", "body": "Opening hours, the basics, what to ask next. Nothing it has to guess."},
+    {"headline": "Anything else comes back to you.", "accent": "comes back to you", "body": "If it isn't sure, it says so and hands the message over."},
+    {"headline": "Helpful, not hidden.", "accent": "not hidden", "body": "You can read it, change it, or switch it off whenever you like."}
+  ]},
+  "reel": {"beats": [
+    {"text": "Would you trust a helper you can't see?", "accent": "can't see"},
+    {"text": "It's your name on every reply it sends.", "accent": "your name"},
+    {"text": "So what if you could read every single one?", "accent": "read every single one"},
+    {"text": "You set what it answers. The rest comes back to you.", "accent": "comes back to you."},
+    {"text": "Helpful, not hidden.", "bubble": "I'm not sure about that one, so I'll pass it to the owner.", "accent": "not hidden."}
+  ]}
+}
