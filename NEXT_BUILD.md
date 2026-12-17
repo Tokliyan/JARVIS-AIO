@@ -9,14 +9,14 @@ hardware.
 This file holds the **current state only**. Each night replaces "Last check"
 instead of adding to it. Past nights are in git history.
 
-## Last check — 17 Dec 2026: OK
+## Last check — 18 Dec 2026: OK
 
 - Roadmap queue: read OK, 0 open items (4 projects seen; the unfiltered read
   returned 0 as well, so it isn't the `?project=ambient` filter hiding work).
-- Last successful queue read: 17 Dec 2026.
+- Last successful queue read: 18 Dec 2026.
 - Built: nothing — the roadmap had no open items and nothing was queued in this
   file.
-- Daily Status report: sent.
+- Daily Status report: sent (filed under run_date 2026-12-18).
 - What it means: nothing was waiting tonight, and the app, the token, the build
   and the tests are all healthy.
 - Health: npm run build ok, npm test 95/95, NIGHT_RUN_TOKEN set.
