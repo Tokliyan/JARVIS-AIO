@@ -9,16 +9,20 @@ hardware.
 This file holds the **current state only**. Each night replaces "Last check"
 instead of adding to it. Past nights are in git history.
 
-## Last check — 18 Dec 2026: OK
+## Last check — 18 Dec 2026: BLIND
 
-- Roadmap queue: read OK, 0 open items (4 projects seen; the unfiltered read
-  returned 0 as well, so it isn't the `?project=ambient` filter hiding work).
-- Last successful queue read: 18 Dec 2026.
-- Built: nothing — the roadmap had no open items and nothing was queued in this
-  file.
-- Daily Status report: sent (filed under run_date 2026-12-18).
-- What it means: nothing was waiting tonight, and the app, the token, the build
-  and the tests are all healthy.
+- Roadmap queue: FAILED twice: attempt 1 HTTP 503: no error text; attempt 2
+  HTTP 503: no error text.
+- Last successful queue read: 18 Dec 2026 (the earlier run the same day; this
+  run never reached the app).
+- Built: nothing — the roadmap couldn't be read and nothing was queued in this
+  file, so there was no work to do.
+- Daily Status report: FAILED twice: attempt 1 HTTP 503: no error text;
+  attempt 2 HTTP 503: no error text. Daily Status and the Kindle will show a
+  gap for this date, so this note is the only record of the run.
+- What it means: the app on Render answered every call with 503, so the
+  roadmap's real state is unknown tonight; the repo itself is healthy.
+- Fix: Check Render's logs for jarvis-aio.
 - Health: npm run build ok, npm test 95/95, NIGHT_RUN_TOKEN set.
 
 ## Queued
