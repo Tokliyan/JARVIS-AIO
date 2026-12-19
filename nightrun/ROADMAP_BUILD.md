@@ -29,10 +29,14 @@ curl -sS --max-time 90 -w '\nHTTP %{http_code}\n' \
   "https://jarvis-aio.onrender.com/api/nightrun/queue?project=ambient"
 ```
 
-**Retry once.** If a call doesn't get a usable answer (it's refused or
-blocked by the environment, the network or proxy errors, it times out, or the
-server returns 5xx), wait 30 seconds and run the exact same command one more
-time. Only one retry per call. Don't retry a 401 or a 400: those won't change.
+**Retry for about 3 minutes.** If the app itself doesn't give a usable
+answer (it times out or returns 5xx, such as a 503 while Render is waking up
+or having an outage), wait 30 seconds and run the exact same command again.
+Keep going until it works or about 3 minutes have passed since the first
+attempt (at most 6 attempts per call), then treat it as failed. If the call is
+refused or blocked by the environment, or the network or proxy errors, retry
+it once after 30 seconds and no more. Don't retry a 401 or a 400: those won't
+change.
 
 **Don't work around a block.** If the environment refuses the call, don't try
 another tool, another URL, a proxy, a cache or a mirror. A refusal is the
@@ -49,7 +53,7 @@ roadmap item that isn't `done`.
 
 - **200:** these items are tonight's work, together with anything listed under
   "Queued" in `NEXT_BUILD.md`.
-- **Failed twice:** build only what is listed under "Queued" in
+- **Failed after the retries:** build only what is listed under "Queued" in
   `NEXT_BUILD.md`, which is usually nothing. Don't treat the failed read as
   "nothing queued". The roadmap's real state is unknown tonight, and the note
   has to say so.
@@ -71,7 +75,8 @@ For each item:
    it done once he has run the SQL). Otherwise mark it `done`.
 5. To mark it, `POST /api/nightrun/queue` with
    `{ "project_id", "title" (exact), "status" }`. Use the same retry rule. If
-   marking fails twice, say so in the note. The code is still pushed.
+   marking still fails after the retries, say so in the note. The code is
+   still pushed.
 6. If an item is ambiguous, don't guess. Leave it unbuilt and say in the note
    exactly what is unclear.
 
@@ -87,13 +92,13 @@ For each item:
   "details": { "built": [], "pending_sql": [], "qol_ideas": [] } }
 ```
 
-- If the queue read failed twice, use status `fail`. The summary's first
+- If the queue read failed after the retries, use status `fail`. The summary's first
   sentence names the blocker, e.g. "Couldn't read the roadmap: the
   environment blocked jarvis-aio.onrender.com." Put the fix from the table in
   step 5 into `needs_you`.
 - `qol_ideas`: at most 2 small improvements you noticed. These are optional,
   and the Morning Check picks them up.
-- If the report itself fails twice, Daily Status and the Kindle will show a
+- If the report itself fails after the retries, Daily Status and the Kindle will show a
   gap for this date. The note in `NEXT_BUILD.md` is then the only record, so
   it must be committed and pushed.
 
@@ -106,10 +111,10 @@ else in the file. Git history holds the past nights.
 ```
 ## Last check — <D Mon YYYY>: <OK | BLIND | PARTIAL>
 
-- Roadmap queue: <read OK, N open items | FAILED twice: attempt 1 <outcome>; attempt 2 <outcome>>
+- Roadmap queue: <read OK, N open items | FAILED after N attempts over M min: <last outcome>>
 - Last successful queue read: <D Mon YYYY>
 - Built: <item titles with commit hashes | nothing>
-- Daily Status report: <sent | FAILED twice: attempt 1 <outcome>; attempt 2 <outcome>>
+- Daily Status report: <sent | FAILED after N attempts over M min: <last outcome>>
 - What it means: <one plain sentence>
 - Fix: <one line from the table below; leave this line out when nothing failed>
 - Health: npm run build <ok | failed>, npm test <passed>/<total>, NIGHT_RUN_TOKEN <set | empty>

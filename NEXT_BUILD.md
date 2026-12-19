@@ -2,7 +2,7 @@
 
 **Nightly RoadMap Build: start with `nightrun/ROADMAP_BUILD.md`.** It is the
 full procedure: read the queue through the app (not the Supabase anon key),
-retry a failed call once, build, report, and write the "Last check" note
+retry a failed call for about 3 minutes, build, report, and write the "Last check" note
 below. Only real code changes belong here. This repo can't build physical
 hardware.
 

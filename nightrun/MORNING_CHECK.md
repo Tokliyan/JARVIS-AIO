@@ -14,9 +14,10 @@ his phone. Never invent facts; if you couldn't check something, say so.
 
 **Auth.** Every call to `https://jarvis-aio.onrender.com/api/nightrun/*` needs
 the header `Authorization: Bearer $NIGHT_RUN_TOKEN` (set in this routine's
-environment). Render may be asleep: if a call times out, wait 30s and retry
-once. If `NIGHT_RUN_TOKEN` is empty, you get a 401, or the connection itself is
-blocked (proxy 403, "CONNECT tunnel failed"), do every check in steps 2–3 you
+environment). Render may be asleep or having an outage: if a call times out
+or returns 5xx, wait 30s and retry, and keep going for about 3 minutes (at
+most 6 attempts) before treating it as failed. If `NIGHT_RUN_TOKEN` is empty,
+you get a 401, or the connection itself is blocked (proxy 403, "CONNECT tunnel failed"), do every check in steps 2–3 you
 still can, then go straight to step 6 and make the FIRST line of the push the
 exact blocker ("NIGHT_RUN_TOKEN not set in the routine environment" /
 "jarvis-aio.onrender.com blocked by the environment's network setting").
