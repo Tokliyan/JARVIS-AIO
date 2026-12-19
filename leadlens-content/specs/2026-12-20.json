@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-20",
+  "topic": "The message you type most",
+  "caption": "Most small businesses type the same few replies over and over. Opening hours, how it works, what to send first. Those are the ones a helper can take off your plate. What's the message you type most?",
+  "hashtags": ["#smallbusinessau", "#sydneybusiness", "#tradie", "#automation", "#smallbusinesstips"],
+  "carousel": {"slides": [
+    {"headline": "What's the message you type most?", "accent": "type most"},
+    {"headline": "You've typed it a hundred times.", "accent": "typed it", "body": "Same words, different customer, every single week."},
+    {"headline": "Hours. Location. How it works.", "accent": "How it works", "body": "The basics people ask before they ever book."},
+    {"headline": "None of it needs you.", "accent": "needs you", "body": "It just needs to be answered quickly and clearly."},
+    {"headline": "Hand that one message over.", "accent": "one message", "body": "Start small. A helper takes the repeat question and nothing else."},
+    {"headline": "Keep your time for the real work.", "accent": "real work", "body": "The jobs and the people who actually need you."}
+  ]},
+  "reel": {"beats": [
+    {"text": "What's the message you type most?", "accent": "type most"},
+    {"text": "Same question, different customer, every week.", "accent": "every week."},
+    {"text": "It doesn't need you. It needs a quick, clear answer.", "accent": "quick, clear answer."},
+    {"text": "What if a helper took just that one message?", "accent": "just that one message"},
+    {"text": "You keep the real work.", "bubble": "Hi! We're open from 9. Want me to find you a time?", "accent": "real work."}
+  ]}
+}
