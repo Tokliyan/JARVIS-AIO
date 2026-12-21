@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-22",
+  "topic": "One job for the new year",
+  "caption": "New year, new list. If you could hand off just one job in 2027, would it be the missed calls, the slow replies or the booking back and forth? Tell me which one.",
+  "hashtags": ["#smallbusinessau", "#sydneybusiness", "#tradie", "#automation", "#smallbusinesstips"],
+  "carousel": {"slides": [
+    {"headline": "One job to hand off in the new year", "accent": "One job"},
+    {"headline": "You don't need to fix everything.", "accent": "everything", "body": "A new year doesn't mean a whole new way of working."},
+    {"headline": "Pick the job that wears you down.", "accent": "wears you down", "body": "The one you do on autopilot and quietly dread."},
+    {"headline": "Missed calls. Slow replies. Booking.", "accent": "Booking", "body": "Each one can be taken on by a helper, one at a time."},
+    {"headline": "Start with just that one.", "accent": "just that one", "body": "See how it goes. Add more only if you want to."},
+    {"headline": "Which one would you pick?", "accent": "pick", "body": "Tell me the job that eats your week."}
+  ]},
+  "reel": {"beats": [
+    {"text": "One job to hand off in the new year", "accent": "One job"},
+    {"text": "You don't need to fix everything at once.", "accent": "everything"},
+    {"text": "Pick the one that wears you down every week.", "accent": "wears you down"},
+    {"text": "What if a helper took just that one?", "accent": "just that one"},
+    {"text": "Start small. Add more only if you want to.", "bubble": "Thanks for your message! Let me find you a time.", "accent": "Start small."}
+  ]}
+}
