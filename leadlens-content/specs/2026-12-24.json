@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-24",
+  "topic": "The customer who only asks once",
+  "caption": "A lot of customers ask once, then move on to whoever answers first. If your reply comes hours later, they may already be gone. Who gets back to your customers first when you're busy?",
+  "hashtags": ["#smallbusinessau", "#sydneybusiness", "#tradie", "#automation", "#smallbusinesstips"],
+  "carousel": {"slides": [
+    {"headline": "Some customers only ask once.", "accent": "only ask once"},
+    {"headline": "They message a few businesses.", "accent": "a few businesses", "body": "Then they wait to see who replies first."},
+    {"headline": "You're on a job or on a break.", "accent": "on a job", "body": "The message sits there, unread, while they keep looking."},
+    {"headline": "By tonight they've booked someone else.", "accent": "booked someone else", "body": "Not because you were worse. Just because you were later."},
+    {"headline": "What if the first reply was instant?", "accent": "instant", "body": "A helper answers the basics and asks what they need."},
+    {"headline": "You pick it up from there.", "accent": "from there", "body": "With the details already in front of you."}
+  ]},
+  "reel": {"beats": [
+    {"text": "Some customers only ask once.", "accent": "only ask once."},
+    {"text": "They message a few businesses and wait.", "accent": "wait."},
+    {"text": "You're on a job. Your reply comes hours later.", "accent": "hours later."},
+    {"text": "What if the first reply was instant?", "accent": "instant"},
+    {"text": "You pick it up from there.", "bubble": "Hi! Thanks for getting in touch. What do you need a hand with?", "accent": "from there."}
+  ]}
+}
