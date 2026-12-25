@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-26",
+  "topic": "Fully booked, still replying",
+  "caption": "When you're fully booked, the messages don't stop. Ignoring them feels easier, but a quick, honest reply keeps the door open for later. How do you handle enquiries when your diary is full?",
+  "hashtags": ["#smallbusinessau", "#sydneybusiness", "#tradie", "#automation", "#smallbusinesstips"],
+  "carousel": {"slides": [
+    {"headline": "Fully booked? The messages keep coming.", "accent": "keep coming"},
+    {"headline": "So you leave them unanswered.", "accent": "unanswered", "body": "You can't take the job, so replying feels like a waste of time."},
+    {"headline": "But silence sounds like a no.", "accent": "silence", "body": "They move on and probably don't think of you again."},
+    {"headline": "A quick, honest reply keeps the door open.", "accent": "honest reply", "body": "Even just: we're full right now, here's when we're free."},
+    {"headline": "What if a helper sent it for you?", "accent": "helper", "body": "It answers every enquiry, even when your diary is packed."},
+    {"headline": "Come back to them when you're ready.", "accent": "when you're ready", "body": "The names and details are waiting in one place."}
+  ]},
+  "reel": {"beats": [
+    {"text": "Fully booked? The messages keep coming.", "accent": "keep coming."},
+    {"text": "You can't take the job, so you leave them unanswered.", "accent": "unanswered."},
+    {"text": "But silence sounds like a no.", "accent": "silence"},
+    {"text": "What if a helper sent an honest reply for you?", "accent": "honest reply"},
+    {"text": "Door open for later.", "bubble": "Thanks for getting in touch! We're full right now. Want us to follow up when we're free?", "accent": "Door open"}
+  ]}
+}
