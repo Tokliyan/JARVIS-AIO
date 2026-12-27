@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-28",
+  "topic": "The first-week-back inbox",
+  "caption": "The first week back, the inbox is full of enquiries that came in while you were away. A helper can reply to the basics so nobody is left waiting for you to catch up. What's the first thing you dread opening after a break?",
+  "hashtags": ["#smallbusinessau", "#sydneybusiness", "#tradie", "#automation", "#smallbusinesstips"],
+  "carousel": {"slides": [
+    {"headline": "Back from a break to a full inbox.", "accent": "full inbox"},
+    {"headline": "Enquiries piled up while you were away.", "accent": "piled up", "body": "Calls, DMs and messages, all waiting for you to catch up."},
+    {"headline": "Each one is a customer who waited.", "accent": "waited", "body": "Some will have already gone to someone who replied sooner."},
+    {"headline": "Catching up takes your first few days.", "accent": "first few days", "body": "Time you'd rather spend on real work and getting back in the swing."},
+    {"headline": "What if a helper replied while you rested?", "accent": "helper", "body": "It answers the basics and asks what each person needs."},
+    {"headline": "You return to a tidy list.", "accent": "tidy list", "body": "Names and details are in one place, ready for you."}
+  ]},
+  "reel": {"beats": [
+    {"text": "Back from a break to a full inbox.", "accent": "full inbox."},
+    {"text": "Enquiries piled up while you were away.", "accent": "piled up"},
+    {"text": "Every one is a customer who waited.", "accent": "waited."},
+    {"text": "What if a helper replied while you rested?", "accent": "helper"},
+    {"text": "You come back to a tidy list.", "bubble": "Hi! Thanks for your message. What do you need a hand with?", "accent": "tidy list."}
+  ]}
+}
