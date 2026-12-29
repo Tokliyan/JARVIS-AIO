@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-30",
+  "topic": "A reminder before they forget",
+  "caption": "Most no-shows aren't rude, they just forgot. A friendly reminder the day before can save the slot, and it doesn't have to be another job for you. Do you send reminders now, or just hope for the best?",
+  "hashtags": ["#smallbusinessau", "#sydneybusiness", "#tradie", "#automation", "#smallbusinesstips"],
+  "carousel": {"slides": [
+    {"headline": "They booked. Then they forgot.", "accent": "forgot"},
+    {"headline": "Most no-shows aren't rude.", "accent": "aren't rude", "body": "Life got busy and the appointment slipped their mind."},
+    {"headline": "You still lose the slot.", "accent": "lose the slot", "body": "Your time is set aside, and nobody turns up."},
+    {"headline": "A reminder the day before helps.", "accent": "reminder", "body": "A short, friendly message with the time and a way to reschedule."},
+    {"headline": "But who has time to send them?", "accent": "time", "body": "Typing the same reminder to every customer gets old fast."},
+    {"headline": "What if a helper sent them for you?", "accent": "helper", "body": "It reminds each customer and tells you if someone needs to move."}
+  ]},
+  "reel": {"beats": [
+    {"text": "They booked. Then they forgot.", "accent": "forgot."},
+    {"text": "Most no-shows aren't rude, they're just busy.", "accent": "busy."},
+    {"text": "You still lose the slot.", "accent": "lose the slot."},
+    {"text": "What if a helper reminded them the day before?", "accent": "helper"},
+    {"text": "You hear straight away if someone needs to move.", "bubble": "Hi! Just a reminder about your appointment tomorrow. Need to change the time?", "accent": "straight away"}
+  ]}
+}
