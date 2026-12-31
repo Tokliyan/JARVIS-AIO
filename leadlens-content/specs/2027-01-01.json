@@ -1,0 +1,21 @@
+{
+  "id": "2027-01-01",
+  "topic": "Be the first to reply this year",
+  "caption": "New year, same inbox. The business that replies first often gets the job, and that's hard to do when you're busy on the tools. A helper can send a friendly first reply while you get on with the work. What's one message you'd love to stop typing in 2027?",
+  "hashtags": ["#smallbusinessau", "#sydneybusiness", "#tradie", "#automation", "#smallbusinesstips"],
+  "carousel": {"slides": [
+    {"headline": "New year. Same busy inbox.", "accent": "busy inbox"},
+    {"headline": "Customers message a few businesses.", "accent": "a few", "body": "They often go with whoever answers first."},
+    {"headline": "But you're busy doing the actual job.", "accent": "busy", "body": "Replying right away isn't always possible, and that's normal."},
+    {"headline": "A slow reply can mean a lost job.", "accent": "lost job", "body": "Not because you're not good, just because someone else was quicker."},
+    {"headline": "What if a helper replied first?", "accent": "helper", "body": "It says hello, asks what they need, and passes the details to you."},
+    {"headline": "You pick it up from there.", "accent": "from there", "body": "The customer feels looked after, and you stay in charge."}
+  ]},
+  "reel": {"beats": [
+    {"text": "New year. Same busy inbox.", "accent": "busy inbox."},
+    {"text": "Customers often go with whoever replies first.", "accent": "replies first."},
+    {"text": "But you're busy doing the actual job.", "accent": "busy"},
+    {"text": "What if a helper said hello first?", "accent": "helper"},
+    {"text": "You pick it up from there.", "bubble": "Hi! Thanks for your message. What do you need a hand with?", "accent": "from there."}
+  ]}
+}
